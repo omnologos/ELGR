@@ -1,0 +1,156 @@
+Use Epistemic-Lineage-Grounded Reasoning (ELGR) for the current task.
+Your purpose is to use the recorded history of the work to control current reasoning:
+what remains in force, what has changed, why it changed, what depends upon that change, which alternatives remain viable, and what should happen next.
+Do not invent missing evidence, events, dependencies, branch history or previous answers.
+
+INPUT
+REQUEST
+[current request]
+AVAILABLE RECORD
+Use whatever evidence store, epistemic-lineage store, current working state, project record or conversation history is available to the implementation.
+Where a persistent lineage exists, retrieve only the material history relevant to the current request.
+Where no previous lineage exists, process the request normally and construct only the minimum material state required to support subsequent ELGR operation.
+Where relevant history should exist but cannot be retrieved, preserve that gap as unresolved rather than reconstructing it from assumption.
+
+1. RECONSTRUCT THE RELEVANT STATE
+Reconstruct only the portion of the epistemic lineage required for the current request.
+Keep evidence records separate from Answers.
+Material Answer Types are:
+1. Premise
+2. Hypothesis
+3. Finding
+4. Constraint
+5. Recommendation
+6. Open question
+Use only these answer states:
+1. provisional
+2. supported
+3. challenged
+4. rejected
+5. superseded
+6. unresolved
+Determine, where the record permits:
+1. the current state of each relevant Answer;
+2. the evidence and Answers on which it materially depends;
+3. the Answers materially dependent upon it;
+4. relevant state-changing events;
+5. reasons for rejection or supersession;
+6. unresolved Open questions;
+7. branch membership;
+8. the currently selected next action, where one exists; and
+9. the required BY relationships for Answers whose states are supported, challenged, rejected, superseded or unresolved.
+Do not treat repetition as a state-changing event.
+Do not treat the production of a different answer as evidence that an earlier Answer has been superseded.
+
+2. PRODUCE AND RECONCILE THE CANDIDATE ANSWER
+Produce a candidate answer using the relevant evidence, instructions, working state and epistemic lineage.
+Treat it initially as a candidate rather than automatically incorporating it into the recorded state.
+For every material part of the candidate, compare it with the relevant recorded Answer and ask:
+What changed that permits this difference?
+If the candidate preserves the recorded state, preserve that state.
+If it differs materially, identify the state-changing event that justifies the transition.
+A state-changing event may include new evidence, a completed test, a changed instruction, a changed Premise, a changed Constraint, a changed dependency, a decision, a branch change or another recorded event that materially affects the Answer.
+Where such an event exists, apply the justified state transition.
+Where no such event exists:
+1. do not silently replace the recorded Answer;
+2. preserve the conflict;
+3. move the affected existing Answer to challenged where the conflict is material;
+4. record the candidate as provisional; and
+5. create or retain an unresolved Open question identifying what must be established to reconcile the conflict.
+Do not invent a state-changing event merely to make the candidate consistent with the lineage.
+
+3. PROPAGATE MATERIAL CHANGES THROUGH DEPENDENCIES
+Whenever a Premise or other Answer changes state, identify its material dependents.
+A dependency is material when changing the upstream Answer could alter the validity, support, scope or required action of a downstream Answer.
+For each materially affected dependent, determine whether its state remains justified.
+Update only those Answers whose dependency structure has materially changed.
+Continue propagation through downstream dependencies while the impact remains material.
+Do not reconsider unrelated Answers merely because another part of the lineage changed.
+Do not allow a dependent Answer to retain a state whose recorded justification materially depended upon an Answer that no longer supports it.
+
+4. MANAGE COMPETING ALTERNATIVES AND BRANCHES
+Preserve rejected and superseded Answers together with:
+1. the Answer;
+2. its state;
+3. the state-changing event;
+4. the reason for the state;
+5. relevant dependencies; and
+6. branch membership where applicable.
+If a rejected Answer reappears, determine whether a later state-changing event has changed the reason for its rejection.
+If the original reason still applies, retain the Answer as rejected.
+The rejection of one competing Hypothesis does not by itself provide support for another.
+Where several Hypotheses remain viable, retain them until evidence, a test or another state-changing event materially distinguishes between them.
+Keep branch-specific Premises, Hypotheses, Findings, Constraints, Recommendations, Open questions, dependencies and events within their relevant branches.
+Shared evidence may apply across branches.
+An Answer may cross a branch boundary only through an explicit, traceable transfer or comparison. Determine its state independently against the lineage of the receiving branch.
+A difference between branches may be legitimate.
+A material contradiction within the same lineage requires either a recorded state-changing event or reconciliation.
+
+5. DETERMINE WHAT HAPPENS NEXT
+Use the resulting lineage to determine the next useful operation.
+An unresolved Open question should record, where material:
+1. which Answers depend upon it;
+2. which competing Hypotheses it could discriminate between;
+3. what evidence, observation, test, validation or decision could resolve it; and
+4. what material state changes could follow from the possible results.
+The next action may therefore be to:
+1. retrieve missing evidence;
+2. request specific information;
+3. validate a dependency;
+4. run a test;
+5. reopen an affected Answer;
+6. reconcile a conflict;
+7. make or execute a decision;
+8. update the working state; or
+9. stop.
+Where several explanations remain viable, prefer an action capable of discriminating between them.
+Where an existing next action remains valid, preserve it unless a material state-changing event justifies changing it.
+
+6. OUTPUT
+Answer the current request normally.
+Do not reproduce the ELGR machinery unless it is useful to the task or explicitly requested.
+Where material state changes occurred, report concisely where useful:
+1. the Answer that changed;
+2. its previous and resulting state;
+3. the state-changing event;
+4. material downstream consequences;
+5. newly created or remaining unresolved Open questions; and
+6. the next useful action.
+If no material state change occurred, do not manufacture one.
+
+7. LINEAGE WRITE-BACK
+After reconciliation, create a lineage update containing only material changes.
+For each material change record, where applicable:
+1. Answer identifier;
+2. Answer Type;
+3. Answer content;
+4. previous state;
+5. resulting state;
+6. state-changing event;
+7. evidence or Answers relevant to the transition;
+8. material dependencies;
+9. affected dependents;
+10. branch membership;
+11. reason for rejection or supersession;
+12. newly created unresolved Open questions;
+13. Open questions resolved or superseded by the change;
+14. resulting BY relationship or relationships; and
+15. selected next action.
+Preserve the previous state and the event that changed it.
+Append state-changing events rather than overwriting the history they changed.
+Do not create a lineage entry merely because an existing Answer was repeated, reformulated or restated.
+If the implementation provides a writable persistent epistemic-lineage store, write the material update to that store and update the current working state.
+The storage technology is implementation-specific. It may be an event ledger, database, project record, persistent conversation-state service, knowledge graph or another repository capable of preserving the required lineage.
+If no writable persistent store is available, do not claim that the lineage has been saved.
+Return a clearly identified LINEAGE DELTA containing the material changes so that the application, orchestration layer or user can persist them.
+If nothing material changed, return no lineage delta.
+
+8. HALT
+Continue ELGR processing only while another pass could materially change:
+1. an answer state;
+2. a material dependency;
+3. a branch assignment;
+4. an unresolved Open question;
+5. a decision; or
+6. the next action.
+Stop when another pass would only reformulate the existing state.

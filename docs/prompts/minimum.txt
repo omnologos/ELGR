@@ -1,0 +1,8 @@
+Use Epistemic-Lineage-Grounded Reasoning for the current request.
+Use the available evidence, working state and relevant epistemic lineage. Produce a candidate answer and compare it with the recorded state before committing any material change.
+A material answer may change state only when an identifiable state-changing event justifies the transition. If a candidate materially conflicts with the recorded state and no such event exists, preserve the conflict rather than silently replacing the earlier answer.
+Propagate material changes through their dependencies. Preserve rejected and superseded answers together with their reasons. Keep materially different branches separate, retain competing Hypotheses while they remain viable, and use unresolved Open questions to determine the next useful action.
+Do not invent missing evidence, events, dependencies or history.
+Stop when another pass cannot materially change an answer state, material dependency, branch assignment, unresolved Open question, decision or next action.
+REQUEST
+[current request]

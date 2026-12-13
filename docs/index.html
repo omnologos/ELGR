@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELGR · Epistemic-Lineage-Grounded Reasoning</title>
+<style>
+body{margin:0;background:#f9f6ee;color:#142e39;font:1.12rem/1.6 system-ui}main{max-width:46rem;padding:6vh 6vw;margin:auto}header,footer{border-top:2px solid;padding-top:1rem;font-size:.9rem}h1,h2{font:normal clamp(2rem,5vw,3.8rem)/1.09 Georgia;overflow-wrap:anywhere}h2{font-size:1.8rem}a{color:#065f59;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0}nav a:first-child{background:#075951;color:white;text-decoration:none}nav a{padding:.55rem .8rem}footer{margin-top:3rem}strong{color:#92421f}
+</style>
+<main><header>ELGR &nbsp; / &nbsp; Maurizio Morabito &nbsp; · &nbsp; 22 September 2026</header>
+<h1>Epistemic-Lineage-Grounded Reasoning</h1>
+<p><strong>When a premise fails, which decisions should change?</strong></p>
+<p>A team proposes restarting a payment service because it suspects a configuration error. The configuration turns out to have been correct. Can the team still justify the restart?</p>
+<nav><a href="paper/ELGR-2026-09-22.pdf">Read the paper · PDF</a><a href="prompts/minimum.txt">Minimum prompt</a><a href="prompts/full.txt">Full prompt</a></nav>
+<h2>Follow the evidence through the decision</h2>
+<p>Reject the configuration hypothesis. Challenge the restart because it depended on that hypothesis. Keep the earlier rejection of certificate expiry because independent telemetry still supports it.</p>
+<p>The cause is open again. Checking for lost or duplicated messages could help identify the cause and establish whether reconciliation needs to be rerun.</p>
+<p>ELGR proposes recording those dependencies and the events that change them. Section 8 follows the incident step by step. Section 11 gives the instructions for applying the method.</p>
+<footer><a href="https://github.com/omnologos/ELGR/">GitHub</a> · Paper and prompts © Maurizio Morabito · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>Research proposal · The incident illustrates the method. No experimental results are claimed.</footer></main></html>

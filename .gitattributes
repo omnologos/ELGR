@@ -1,0 +1,6 @@
+* text=auto
+*.pdf binary
+*.md text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.cff text eol=lf

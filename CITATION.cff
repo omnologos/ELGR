@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the dated manuscript below."
+title: "Epistemic-Lineage-Grounded Reasoning"
+authors:
+  - family-names: Morabito
+    given-names: Maurizio
+preferred-citation:
+  type: manuscript
+  title: "Epistemic-Lineage-Grounded Reasoning — Self-generated RAG, in time"
+  authors:
+    - family-names: Morabito
+      given-names: Maurizio
+  year: 2026
+  month: 9
+  day: 22
+repository-code: "https://github.com/omnologos/ELGR"
