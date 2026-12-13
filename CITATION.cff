@@ -4,13 +4,17 @@ title: "Epistemic-Lineage-Grounded Reasoning"
 authors:
   - family-names: Morabito
     given-names: Maurizio
+version: 0.1.0
+license: CC-BY-4.0
+url: https://omnologos.github.io/ELGR/
 preferred-citation:
-  type: manuscript
+  type: unpublished
   title: "Epistemic-Lineage-Grounded Reasoning — Self-generated RAG, in time"
   authors:
     - family-names: Morabito
       given-names: Maurizio
   year: 2026
-  month: 9
-  day: 22
+  doi: 10.5281/zenodo.25169424
+  url: https://doi.org/10.5281/zenodo.25169424
+  notes: "Manuscript dated 22 September 2026; Zenodo preprint, version 0.1.0."
 repository-code: "https://github.com/omnologos/ELGR"
