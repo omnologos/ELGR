@@ -1,0 +1,40 @@
+{
+  "title": "Epistemic-Lineage-Grounded Reasoning — Self-generated RAG, in time",
+  "description": "ELGR proposes a framework for recording the evidence supporting conclusions, the reasons earlier hypotheses were rejected, and the dependencies connecting premises and decisions, supporting selective reconsideration when evidence changes. The manuscript is dated 22 September 2026 and includes an illustrative payment-service incident and minimum and full prompts. This is a research proposal, not an experimentally validated implementation; no measured performance results are claimed.",
+  "creators": [
+    {
+      "name": "Morabito, Maurizio",
+      "affiliation": "Nexological Press",
+      "orcid": "0009-0004-5497-6858"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "epistemic lineage",
+    "artificial intelligence",
+    "large language models",
+    "reasoning",
+    "retrieval-augmented generation",
+    "provenance",
+    "belief revision",
+    "dependency tracking",
+    "prompt methodology",
+    "decision support"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25169424",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://omnologos.github.io/ELGR/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
