@@ -1,6 +1,6 @@
 # Epistemic-Lineage-Grounded Reasoning (ELGR)
 
-**Maurizio Morabito** · Research proposal · 22 September 2026
+**Maurizio Morabito** · [ORCID 0009-0004-5497-6858](https://orcid.org/0009-0004-5497-6858) · Research proposal · 22 September 2026
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169424.svg)](https://doi.org/10.5281/zenodo.25169424)
 
@@ -29,3 +29,11 @@ This release presents a proposed framework and an illustrative scenario. It cont
 The manuscript and both prompts are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [licence notice](LICENSE) for scope and attribution.
 
 Morabito, Maurizio (2026). *Epistemic-Lineage-Grounded Reasoning — Self-generated RAG, in time*. Manuscript dated 22 September 2026. Preprint, v0.1.0. [DOI: 10.5281/zenodo.25169424](https://doi.org/10.5281/zenodo.25169424). [ELGR repository](https://github.com/omnologos/ELGR/).
+
+## Related research
+
+[BBIM — Building Bridges Innovation Methodology](https://omnologos.github.io/BBIM/) · [Repository](https://github.com/omnologos/BBIM) · [Public prompts DOI](https://doi.org/10.5281/zenodo.25425206)
+
+[NSOS — Novel Semantic Operating System](https://omnologos.github.io/NSOS/) · [Repository](https://github.com/omnologos/NSOS) · [Specification DOI](https://doi.org/10.5281/zenodo.25167410)
+
+[Research portfolio](https://omnologos.github.io/)
