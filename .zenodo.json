@@ -12,7 +12,6 @@
   "publication_type": "preprint",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "language": "eng",
   "keywords": [
     "epistemic lineage",
     "artificial intelligence",
@@ -36,5 +35,6 @@
       "relation": "isDocumentedBy",
       "scheme": "url"
     }
-  ]
+  ],
+  "notes": "CC BY 4.0 applies to the dated manuscript and the minimum and full prompt texts; see the repository LICENSE for scope. No licence is granted for other repository files."
 }
