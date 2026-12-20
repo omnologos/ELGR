@@ -4,6 +4,7 @@ title: "Epistemic-Lineage-Grounded Reasoning"
 authors:
   - family-names: Morabito
     given-names: Maurizio
+    orcid: "https://orcid.org/0009-0004-5497-6858"
 version: 0.1.0
 license: CC-BY-4.0
 url: https://omnologos.github.io/ELGR/
@@ -13,6 +14,7 @@ preferred-citation:
   authors:
     - family-names: Morabito
       given-names: Maurizio
+      orcid: "https://orcid.org/0009-0004-5497-6858"
   year: 2026
   doi: 10.5281/zenodo.25169424
   url: https://doi.org/10.5281/zenodo.25169424
